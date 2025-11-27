@@ -1,0 +1,1227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|d:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\project final\\windowsformsapp-login\\user\\view\\ketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\ketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\controller\\exammodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\controller\\exammodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\bxh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\bxh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\reviewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\reviewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\inforuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\inforuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\finalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\finalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\chooseexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\chooseexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\comfirmpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\comfirmpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\capnhatmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\capnhatmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\teacher\\view\\teacherstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\teacher\\view\\teacherstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\controller\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\controller\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\editimport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\editimport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\controller\\modify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\controller\\modify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlydethi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlydethi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlydethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlydethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlydethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlydethi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlydethi.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlydethi.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\addquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\addquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\addquestion.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\addquestion.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\departmenthead\\view\\departmentstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\departmenthead\\view\\departmentstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\departmenthead\\view\\manageassignments.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\departmenthead\\view\\manageassignments.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\formthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\formthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\departmenthead\\view\\approveexams.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\departmenthead\\view\\approveexams.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\departmenthead\\view\\departmentstatistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\departmenthead\\view\\departmentstatistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\teacher\\view\\teacherstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\teacher\\view\\teacherstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\teacher\\view\\hometeacher.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\teacher\\view\\hometeacher.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\departmenthead\\view\\homedepartmenthead.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\departmenthead\\view\\homedepartmenthead.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\teacher\\model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\teacher\\model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\model\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\model\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\model\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\model\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\lambai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\formthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\formthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\editimport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\editimport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\comfirmpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\comfirmpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\capnhatmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\capnhatmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\capnhatmk.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\capnhatmk.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\reviewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\reviewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlymonhoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlymonhoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\model\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\model\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\lambai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\lambai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\list_exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\list_exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\chooseexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\chooseexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\inforuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\inforuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\homeuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\homeuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\ketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\ketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\inforuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\inforuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\register.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\register.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlymonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlymonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\ketqua.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\ketqua.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\bxh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\bxh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\homeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\homeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\finalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\finalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\comfirmpass.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\comfirmpass.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\changepassword.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\changepassword.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\quanlymonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\quanlymonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\homeadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\homeadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\list_exam.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\list_exam.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\finalform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\finalform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\user\\view\\chooseexam.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\user\\view\\chooseexam.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\homeadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\homeadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\formthongke.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\formthongke.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\editquestion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\editquestion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\windowsformsapp-login\\admin\\view\\editimport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0AB4A7-B4CE-4B91-8C61-24A28B5A7D26}|WindowsFormsApp-Login\\Jack100cu.csproj|solutionrelative:windowsformsapp-login\\admin\\view\\editimport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 24,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExamModify.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\Controller\\ExamModify.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\Controller\\ExamModify.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\Controller\\ExamModify.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\Controller\\ExamModify.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAmwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:24:22.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Register.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\Register.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Register.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:25:43.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "menu.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\menu.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\menu.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\menu.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:18:27.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LamBai.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\LamBai.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\LamBai.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\LamBai.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\LamBai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:01:29.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KetQua.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\KetQua.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\KetQua.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\KetQua.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\KetQua.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:16:13.378Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InforUser.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\InforUser.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\InforUser.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\InforUser.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\InforUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T14:48:39.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CapNhatMK.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T15:09:05.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Login.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\Login.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Login.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T14:53:11.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReviewTest.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ReviewTest.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ReviewTest.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ReviewTest.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ReviewTest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:00:17.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BXH.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\BXH.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\BXH.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\BXH.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\BXH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:59:05.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TeacherStatistics.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:25:26.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FinalForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\FinalForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\FinalForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\FinalForm.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\FinalForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:00:21.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChooseExam.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChooseExam.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ChooseExam.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChooseExam.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ChooseExam.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:08:51.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChangePassword.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChangePassword.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ChangePassword.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChangePassword.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ChangePassword.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T15:09:08.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ComfirmPass.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:08:53.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\Controller\\Connection.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\Controller\\Connection.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\Controller\\Connection.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\Controller\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T15:38:49.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Modify.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\Controller\\Modify.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\Controller\\Modify.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\Controller\\Modify.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\Controller\\Modify.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:51:28.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditImport.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\EditImport.cs",
+              "ToolTip": "D:\\Code\\job_freelance\\asp.net\\Phan_Men_Luyen_Thi_Trac_Nghiem\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.cs [Design]",
+              "RelativeToolTip": "..\\..\\Code\\job_freelance\\asp.net\\Phan_Men_Luyen_Thi_Trac_Nghiem\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T15:16:12.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuanLyDeThi.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.Designer.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowLMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:42:52.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLyDeThi.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs",
+              "ToolTip": "D:\\Code\\job_freelance\\asp.net\\Phan_Men_Luyen_Thi_Trac_Nghiem\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs [Design]",
+              "RelativeToolTip": "..\\..\\Code\\job_freelance\\asp.net\\Phan_Men_Luyen_Thi_Trac_Nghiem\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T15:43:23.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "QuanLyDeThi.resx",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.resx",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.resx",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-16T15:04:26.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "QuanLyDeThi.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\QuanLyDeThi.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAwPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:04:51.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddQuestion.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\AddQuestion.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\AddQuestion.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\AddQuestion.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\AddQuestion.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAlwBkBAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T09:12:08.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddQuestion.resx",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\AddQuestion.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\AddQuestion.resx",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\AddQuestion.resx",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\AddQuestion.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-16T14:57:41.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DepartmentStatistics.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:25:44.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ManageAssignments.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\ManageAssignments.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\DepartmentHead\\View\\ManageAssignments.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\ManageAssignments.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\DepartmentHead\\View\\ManageAssignments.Designer.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:19:47.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormThongKe.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAvwF0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:34:04.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DepartmentStatistics.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\DepartmentHead\\View\\DepartmentStatistics.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:19:56.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApproveExams.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\ApproveExams.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\DepartmentHead\\View\\ApproveExams.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\ApproveExams.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\DepartmentHead\\View\\ApproveExams.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwC0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:20:02.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeDepartmentHead.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\HomeDepartmentHead.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\DepartmentHead\\View\\HomeDepartmentHead.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\DepartmentHead\\View\\HomeDepartmentHead.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\DepartmentHead\\View\\HomeDepartmentHead.Designer.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAawHgAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:56:55.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TeacherStatistics.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Teacher\\View\\TeacherStatistics.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwCIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:12:46.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeTeacher.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\View\\HomeTeacher.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Teacher\\View\\HomeTeacher.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\View\\HomeTeacher.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Teacher\\View\\HomeTeacher.Designer.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAawFsAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:54:41.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\Model\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\Model\\TaiKhoan.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\Model\\TaiKhoan.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\Model\\TaiKhoan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:37:49.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\Model\\Teacher.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Teacher\\Model\\Teacher.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Teacher\\Model\\Teacher.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Teacher\\Model\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:44:51.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "History.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\Model\\History.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\Model\\History.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\Model\\History.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\Model\\History.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:46:25.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\Model\\Question.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\Model\\Question.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\Model\\Question.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\Model\\Question.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T06:46:14.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Program.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T10:07:14.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Home.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Home.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Home.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Home.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Home.Designer.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAADgv2QAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:36:50.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ReviewTest.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ReviewTest.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ReviewTest.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ReviewTest.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ReviewTest.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAwwBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:35:19.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Register.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Register.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\Register.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Register.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\Register.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:33:08.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\packages.config",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\packages.config",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\packages.config",
+              "RelativeToolTip": "WindowsFormsApp-Login\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-22T03:01:01.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "menu.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\menu.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\menu.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\menu.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:32:51.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\Login.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\Login.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\Login.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:29:39.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "List_Exam.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\List_Exam.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\List_Exam.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\List_Exam.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\List_Exam.Designer.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAADgv0kAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:29:03.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "List_Exam.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\List_Exam.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\List_Exam.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\List_Exam.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\List_Exam.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwDMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:28:59.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LamBai.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\LamBai.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\LamBai.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\LamBai.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\LamBai.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:25:56.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "KetQua.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\KetQua.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\KetQua.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\KetQua.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\KetQua.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:23:47.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "InforUser.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\InforUser.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\InforUser.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\InforUser.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\InforUser.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:22:00.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "HomeUser.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\HomeUser.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\HomeUser.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\HomeUser.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\HomeUser.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:19:10.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "HomeUser.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\HomeUser.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\HomeUser.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\HomeUser.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\HomeUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:19:06.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "FinalForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\FinalForm.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\FinalForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\FinalForm.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\FinalForm.Designer.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAADgv1MAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:17:22.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ComfirmPass.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ComfirmPass.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ComfirmPass.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ComfirmPass.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ComfirmPass.Designer.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAADgv/kAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:16:20.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ComfirmPass.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ComfirmPass.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:16:16.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ChooseExam.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChooseExam.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ChooseExam.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChooseExam.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ChooseExam.Designer.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAADgv74AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:14:46.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ChooseExam.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChooseExam.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ChooseExam.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChooseExam.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ChooseExam.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAawJMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:14:41.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ChangePassword.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChangePassword.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ChangePassword.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChangePassword.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ChangePassword.Designer.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAADgv+QAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:10:32.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CapNhatMK.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\CapNhatMK.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\CapNhatMK.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\CapNhatMK.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\CapNhatMK.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:05:55.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CapNhatMK.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\CapNhatMK.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T17:05:11.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "BXH.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\BXH.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\BXH.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\BXH.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\BXH.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:59:18.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "QuanLyMonHoc.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.Designer.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:44:43.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "QuanLyMonHoc.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAgwCAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:44:39.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "HomeAdmin.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.Designer.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAADgv9YAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:35:38.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "HomeAdmin.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\HomeAdmin.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:35:19.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "FormThongKe.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\FormThongKe.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\FormThongKe.Designer.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAYwJUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:34:07.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "EditQuestion.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditQuestion.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\EditQuestion.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditQuestion.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\EditQuestion.Designer.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:32:50.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "EditImport.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\EditImport.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\EditImport.Designer.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAADgvwMBAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:15:06.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EditImport.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\EditImport.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\EditImport.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\EditImport.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAgwNgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:04:41.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FormThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs",
+              "ToolTip": "D:\\Code\\job_freelance\\asp.net\\Phan_Men_Luyen_Thi_Trac_Nghiem\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs [Design]",
+              "RelativeToolTip": "..\\..\\Code\\job_freelance\\asp.net\\Phan_Men_Luyen_Thi_Trac_Nghiem\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\FormThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T15:16:37.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ChangePassword.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChangePassword.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\ChangePassword.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\ChangePassword.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\ChangePassword.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAWwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T15:14:25.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "InforUser.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\InforUser.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\InforUser.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\InforUser.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\InforUser.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAIAzwFEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T15:09:26.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "KetQua.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\KetQua.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\KetQua.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\KetQua.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\KetQua.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAIAzwNQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:16:23.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LamBai.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\LamBai.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\LamBai.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\LamBai.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\LamBai.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwHcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:01:50.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "FinalForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\FinalForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\User\\View\\FinalForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\User\\View\\FinalForm.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\User\\View\\FinalForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T16:00:23.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "QuanLyMonHoc.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\Final\\Final\\Tuoi-Final\\Tuoi-Final\\Tuoi-Final\\WindowsFormsApp-Login\\Admin\\View\\QuanLyMonHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T15:42:22.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "QuanLyNguoiDung.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\Final\\Final\\Tuoi-Final\\Tuoi-Final\\Tuoi-Final\\WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T13:50:27.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "QuanLyNguoiDung.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\PROJECT FINAL\\WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs",
+              "RelativeToolTip": "WindowsFormsApp-Login\\Admin\\View\\QuanLyNguoiDung.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAlwEkAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-12T13:50:29.252Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1357 @@
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.WinForms.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.Wpf.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.pdb
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.xml
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.WinForms.pdb
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.WinForms.xml
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.Wpf.pdb
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\LiveCharts.Wpf.xml
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormDeThi.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormUser.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.MonHoc.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.ThongKe.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Downloads\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu_UI_v1.52.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormDeThi.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormUser.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.MonHoc.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.ThongKe.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+E:\CODE\C#\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormDeThi.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormUser.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.MonHoc.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.ThongKe.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Tải C#\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+C:\Users\admin\Downloads\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Tuoi-Final\Tuoi\Tuoi\Tuoi\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Tuoi-Final\WindowsFormsApp-Login-master\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+C:\Users\ad\Downloads\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.TimKiem.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+C:\Users\admin\Downloads\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Tải C#\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+C:\Users\admin\Downloads\Final\Final\Tuoi-Final\Tuoi-Final\Tuoi-Final\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Downloads\NHÓM 11_21CN1\NHÓM 11_21CN1\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\C# 21CN1\Phần Mềm Luyện Thi Trắc Nghiệm\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Code\job_freelance\asp.net\Phan_Men_Luyen_Thi_Trac_Nghiem\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe.config
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe.config
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.exe
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\WindowsFormsApp-Login.pdb
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\BouncyCastle.Crypto.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Licensing.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Guna.UI2.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.pdfa.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdance.RJControls.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\RJCodeAdvance.RJControls.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.dll
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.Dataviz.WinForms.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.barcodes.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.bouncy-castle-connector.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.commons.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.forms.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.io.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.kernel.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.layout.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfa.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.pdfua.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.sign.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.styledxmlparser.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itext.svg.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\itextsharp.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\Newtonsoft.Json.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Buffers.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Memory.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Numerics.Vectors.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\bin\Debug\System.ValueTuple.xml
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.AssemblyReference.cache
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe.config
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddOption.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.AddQuestion.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditImport.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.EditQuestion.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.FormThongKe.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.HomeAdmin.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyDeThi.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyMonHoc.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Admin.View.QuanLyNguoiDung.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Teacher.View.AddQuestionToDraft.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Teacher.View.CreateExam.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.BXH.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.CapNhatMK.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ComfirmPass.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.FinalForm.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Home.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChangePassword.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.ChooseExam.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.InforUser.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.KetQua.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.List_Exam.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.ReviewTest.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.LamBai.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Login.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.Properties.Resources.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.HomeUser.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.menu.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.User.View.Register.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.GenerateResource.cache
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.CoreCompileInputs.cache
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\Jack100cu.csproj.Up2Date
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.exe
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp-Login.pdb
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.DepartmentHead.View.ApproveExams.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.DepartmentHead.View.DepartmentStatistics.resources
+D:\Đồ án tốt nghiệp\PROJECT FINAL\WindowsFormsApp-Login\obj\Debug\WindowsFormsApp_Login.DepartmentHead.View.ManageAssignments.resources
